@@ -4,20 +4,19 @@
 
 > **安全提示：** 第三方充值服务可能需要额外的账号授权信息，请充分了解其安全风险，不要向任何不可信第三方提供密码、验证码、Cookie、Session Token 或 API Key。
 
-> 本文更新于 2026 年 11 月 16 日。**如果对你有帮助的话，希望给一个小⭐️⭐️支持一下，本教程持续更新**。
+> 本文更新于 2026 年 11 月 24 日。**如果对你有帮助的话，希望给一个小⭐️⭐️支持一下，本教程持续更新**。
 
 ## ChatGPT最近动态
 
-| 本次更新 | 对订阅和充值的影响 | 详细说明 |
+截至 **2026 年 11 月 24 日**，保留最近五条与 ChatGPT 使用相关的动态，按发布日期倒序排列。功能逐步开放，实际可用范围以账号、地区及工作区设置为准。
+
+| 发布日期 | 动态 | 主要变化与可用范围 |
 | --- | --- | --- |
-| Pro 额度调整 | Pro 200 此前宣布的额度削减已取消；Pro 100、Pro 500 的 Work/Codex 额度增加，Plus 不变 | [Pro 档位与额度教程](./docs/chatgpt-pro-recharge-guide.md) · [官方说明](https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers) |
-| Pro API credits 福利 | 符合条件的 Pro 可激活 API credits；它与 ChatGPT、Codex 用量分开 | [福利领取与限制](./docs/chatgpt-pro-recharge-guide.md#买-pro-现在能领取-api-credits-吗) · [官方规则](https://help.openai.com/en/articles/20001626-api-credits-benefit-for-eligible-chatgpt-subscriptions) |
-| Claude Fable 5.2 | 同步 11 月 9 日发布的新模型、付费套餐可用范围与 API 说明 | [Claude 充值教程](./docs/claude-recharge-guide.md) · [官方发布](https://www.anthropic.com/claude-fable-and-mythos-5-2) |
-| GPT-6.1 Terra | 10 月 26 日加入 Work/Codex，补充模型入口与 Plus 可用条件 | [Plus 与 Codex 教程](./docs/chatgpt-plus-codex.md) · [官方日志](https://learn.chatgpt.com/docs/changelog) |
-| Images 2.6 与 Wallet | 补充图片功能和 agent 购物付款说明，避免与会员充值混淆 | [下方常见问题](#常见问题) · [官方发布记录](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) |
-
-当前 Pro 有 100、200、500 美元/月三个档位。Pro 200 原较低的 Work/Codex 额度已翻倍并与较高额度统一；已有较高额度的用户保留原额度。已有订阅无需取消重买即可获得适用调整，具体权益以账号显示为准。
-
+| 2026-11-23 | **GPT-6.2 加入 Chat** | 面向 Plus、Pro、Business 和 Enterprise 逐步推出，增强复杂指令、联网查找和图片理解。Chat 使用针对日常对话优化的 GPT-6.2 Sol 版本；此次更新不改变 Work/Codex 的模型。[官方说明](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) |
+| 2026-11-20 | **ChatGPT Space 向 Plus 开放** | 开始向全球年满 18 岁的 Plus 用户推出，可创建协作页面和演示文稿，并结合已连接的应用自动更新。Space 取代 Library，成为页面、幻灯片、图片和上传文件的入口。[官方说明](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) |
+| 2026-11-19 | **ChatGPT 移动端新版体验** | dot 拥有独立标签页，可将 Codex、Projects、Images 等固定到标签栏。首先向部分支持地区的成年 Pro 用户推出，暂不包括欧洲经济区、英国、瑞士和韩国。[官方说明](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) |
+| 2026-11-18 | **Live Dictation 实时听写** | 边说边转写为文字，移除原有 10 分钟录音限制；向所有套餐的 iOS、Android、网页和桌面端逐步开放。这是语音输入功能，与语音对话不同。[官方说明](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) |
+| 2026-11-17 | **GPT-6.2 Astra / Sol 发布** | 加入 ChatGPT Work、Codex 和 API。Astra 面向复杂推理与专业项目，Sol 面向日常编程、写作和多步骤任务。Work 支持 Plus、Pro 等付费套餐；Pro 200 可在 Work/Codex 中使用 Sol 的 Ultrafast 模式。[官方发布](https://learn.chatgpt.com/docs/whats-new/gpt-62-astra-sol) |
 
 ## ChatGPT充值方法
 
@@ -64,18 +63,9 @@
 
 充值购买的是 **ChatGPT Plus/Pro 会员**，不是单独购买某一个模型。充值成功后，可以使用哪些模型和功能，以 OpenAI 当时向该套餐、账号和地区实际开放的内容为准。
 
-模型与套餐分别更新。GPT-6.1 Terra 已加入 Work/Codex，但不在 Chat 中提供；不能只根据模型名称判断充值商品。具体入口、模型和额度见  [ChatGPT PLUS/Pro充值服务](https://payai.plus/)，并以账号实际显示为准。
+模型与套餐分别更新。GPT-6.2 Astra / Sol 已加入 Work/Codex，Chat 也开始推出针对日常对话优化的 GPT-6.2。已有会员先检查模型列表与剩余额度，无需仅因模型升级重复购买订阅；具体权限见[官方模型说明](https://learn.chatgpt.com/docs/model-selection)。需要开通会员时，可查看 [ChatGPT PLUS/PRO充值网站](https://payai.plus/) 的当前商品与到账条件。
 
-更新与验证记录（资料核对与历史实测分别标注）：
-
-- **2026 年 11 月 16 日｜官方资料核对**：修正 Pro 额度说明，补充 API credits 福利、GPT-6.1 Terra、Images 2.6 与 Wallet，并同步 Claude Fable 5.2；未重新进行第三方付款实测。
-- **2026 年 10 月 3 日｜历史资料记录，已被新规则替代**：当时记录 Pro 恢复订阅与额度调整；当前应查看上方最新说明。
-- **2026 年 9 月 8 日｜模型资料更新**：GPT-6 Astra 发布后更新模型说明；充值购买的仍是 Plus/Pro 会员，具体模型权限以账号实际开放情况为准。
-- **2026 年 7 月 31 日｜历史实测记录**：第三方服务页面、微信支付和卡密充值流程再次检查，方案仍可用。
-- **2026 年 7 月 9 日｜历史实测记录**：GPT-5.6 Sol、Terra、Luna 发布后复测，方案仍可用。
-- **2026 年 4 月 24 日｜历史实测记录**：GPT-5.5 发布后复测，方案仍可用。
-- **2026 年 4 月 21 日｜历史实测记录**：GPT Image 2 发布后复测，方案仍可用。
-- **2026 年 3 月 5 日｜历史实测记录**：GPT-5.4 发布后复测，方案仍可用。
+最近资料核对：**2026 年 11 月 24 日**，同步上方五条官方动态。本次未重新进行第三方付款实测；历史充值截图保留原日期，当前价格、商品和售后规则以下单页面为准。
 
 ### 选择代充平台时看什么？
 
