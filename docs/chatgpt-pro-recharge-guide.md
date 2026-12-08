@@ -1,6 +1,6 @@
 ---
 title: ChatGPT Pro充值教程｜100、200、500美元档位与国内付款
-description: 更新ChatGPT Pro的100、200、500美元月费档位，补充额度调整、API credits福利、Terra模型、人民币卡密购买及套餐到账核对步骤。
+description: 对比ChatGPT Plus和Pro的100、200、500美元月费档位，说明GPT-6.2、Ultrafast、Work与Codex用量、API credits福利和人民币充值到账核对步骤。
 keywords:
   - ChatGPT Pro充值
   - ChatGPT Pro充值教程
@@ -22,7 +22,8 @@ keywords:
   - ChatGPT海外信用卡
   - ChatGPT支付失败
   - ChatGPT Codex额度
-  - GPT-6 Astra
+  - GPT-6.2 Astra
+  - GPT-6.2 Sol
   - ChatGPT Pro 500美元
   - 第三方充值平台
 tags:
@@ -34,7 +35,7 @@ tags:
   - OpenAI支付
 faq:
   - q: "ChatGPT Pro当前有哪些月费档位？"
-    a: "截至2026年11月16日，官方定价页列出100、200、500美元月费档位，最终价格、税费和权益以账号结账页为准。"
+    a: "截至2026年12月8日，官方定价页列出100、200、500美元月费档位，最终价格、税费和权益以账号结账页为准。"
   - q: "ChatGPT Pro包含OpenAI API余额吗？"
     a: "符合条件的付费Pro可激活API credits福利，需关联API组织并核对到账；ChatGPT和API仍分开计费，福利不增加登录Codex的用量。"
   - q: "第三方人民币充值后怎样确认到账？"
@@ -43,28 +44,28 @@ faq:
 
 # ChatGPT Pro充值教程｜100、200、500美元档位与国内付款
 
-> **2026年11月16日更新：已核对官方模型与套餐说明；支付方式、可用地区和实际额度以账号页面为准。**
+> **2026 年 12 月 8 日更新。已核对官方模型与套餐说明，实际权益以账号页面为准。**
 
 Plus频繁到用量上限时，可以比较Pro，但先看自己耗在哪类任务上。当前Pro已列有100、200、500美元三个月费档位。
 
 ## ChatGPT Pro现在有几个档位？
 
-官方定价页当前列出 **100、200、500美元/月** 三个Pro价格档，500美元档提供相应的Ultrafast访问权益。具体模型、用量及其他功能要看账号和当前套餐说明。
+Plus 的官方月费为 **20 美元**，Pro 有 **100、200、500 美元/月** 三档。下表中的 Ultrafast 适用于 Work 和 Codex。 [官方定价](https://learn.chatgpt.com/docs/pricing) · [GPT-6.2 速度权益](https://learn.chatgpt.com/docs/whats-new/gpt-62-astra-sol)
 
-| 套餐 | 官方月费 | 购买前的判断 |
-| --- | --- | --- |
-| Plus | 20美元 | 现有用量是否足以完成工作 |
-| Pro 100美元档 | 100美元 | 升级后的权益是否解决实际瓶颈 |
-| Pro 200美元档 | 200美元 | 更高用量是否有持续需求 |
-| Pro 500美元档 | 500美元 | 是否确实需要该档的速度和用量权益 |
+| 套餐 | 官方月费（美元） | Work / Codex 权益 | 每月 API credits（符合资格并激活后） |
+| --- | --- | --- | --- |
+| Plus | 20 | 可用 GPT-6.2 Sol 和 Astra，用完套餐额度后可加购 ChatGPT credits | — |
+| Pro 100 美元档 | 100 | 提供 Pro 用量，可用 GPT-6.2 Sol 和 Astra | 100 美元 |
+| Pro 200 美元档 | 200 | GPT-6.2 Sol 支持 Ultrafast | 200 美元 |
+| Pro 500 美元档 | 500 | GPT-6.2 Sol 和 Astra 均支持 Ultrafast | 500 美元 |
 
-网页标价不等于最终含税金额，也不等于第三方人民币商品售价。
+最终币种与税费以结账页为准。使用 Ultrafast 会加快额度消耗，剩余用量和重置时间可在账号用量页查看。 [速度与用量说明](https://learn.chatgpt.com/docs/pricing#speed-multipliers)
 
 ## 之前听说Pro额度减半，现在是什么规则？
 
-截至2026年11月16日，[官方Pro说明](https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers)已取消此前宣布的Pro 200额度削减。原较低的Work/Codex额度翻倍并统一；原较高额度保持。Pro 100、Pro 500的Work/Codex额度也翻倍，Plus不变。
+OpenAI 在 11 月取消了此前宣布的 Pro 200 额度削减，并调整了各 Pro 档的 Work/Codex 额度。 [官方 Pro 档位说明](https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers)
 
-已有订阅自动获得适用调整，无需等续费，也无需取消重买。额度增加不保证完成任务数等比例增加；Chat中的消息限制与Work/Codex额度也应分别查看。
+查看当前权益时，Chat 消息限制以 Chat 入口提示为准，Work 和 Codex 的剩余用量及重置时间可在账号用量页查看。模型、任务复杂度及速度设置都会影响用量。 [官方用量说明](https://learn.chatgpt.com/docs/pricing#included-usage)
 
 ## 旧称Pro 5x、Pro 20x还能直接照着买吗？
 
@@ -76,9 +77,9 @@ Plus频繁到用量上限时，可以比较Pro，但先看自己耗在哪类任�
 
 购买的是 ChatGPT 订阅，而不是某个模型的永久使用权。ChatGPT 的 Chat、Work 与 Codex 入口也不能混为一谈。
 
-当前 Work/Codex 的模型包括 **GPT-6 Astra、GPT-6.1 Sol、GPT-6.1 Terra、GPT-6 Sol 和 GPT-6 Luna**；其中 GPT-6.1 Sol、GPT-6.1 Terra、GPT-6 Sol、GPT-6 Luna 不在 Chat 中提供。实际选项取决于套餐、客户端和开放进度。
+Plus 和 Pro 可在 Work 网页端、移动端、桌面端以及 Codex 应用和 CLI 中使用 **GPT-6.2 Astra** 和 **GPT-6.2 Sol**。Astra 面向复杂项目，Sol 适合日常编程、写作和多步骤任务。Chat 有单独的模型选择器，具体可用选项以当前账号为准。 [GPT-6.2 官方说明](https://learn.chatgpt.com/docs/whats-new/gpt-62-astra-sol)
 
-GPT-6.1 Terra 于 10 月 26 日加入 Work/Codex，侧重图像理解与电脑操作，开放情况见[官方更新日志](https://learn.chatgpt.com/docs/changelog)。如果主要用来写代码，可以先看 [Plus 与 Codex 的关系](./chatgpt-plus-codex.md)，再决定是否付费升级。
+Work 与 Codex 共用套餐额度。Free 和 Go 用户也可在桌面应用中使用标准速度的 GPT-6 Luna，具体取决于开放进度。 [官方套餐说明](https://learn.chatgpt.com/docs/pricing) · [Plus 与 Codex 的关系](./chatgpt-plus-codex.md)
 
 ## 什么时候值得从Plus升级？
 
@@ -141,9 +142,9 @@ GPT-6.1 Terra 于 10 月 26 日加入 Work/Codex，侧重图像理解与电脑�
 
 ## 买 Pro 现在能领取 API credits 吗？
 
-符合条件的Pro 100、200、500付费订阅可领取API credits福利；Plus不在范围内。订阅须已生效至少7天，领取人须拥有订阅及接收额度的API组织，并使用相同邮箱关联。福利可见性还取决于开放批次和国家/地区，具体资格见[官方福利规则](https://help.openai.com/en/articles/20001626-api-credits-benefit-for-eligible-chatgpt-subscriptions)。
+符合条件的 Pro 100、200、500 付费订阅可领取 API credits 福利。订阅须已生效至少 7 天，领取人须拥有订阅和接收额度的 API 组织，并使用相同邮箱关联。福利入口以账号页面为准。 [官方福利规则](https://developers.openai.com/api/docs/guides/chatgpt-api-credits)
 
-1. 在ChatGPT中打开Settings → Billing，找到API credits福利入口。
+1. 在 ChatGPT 中打开 Settings → Billing 找到 API credits 福利入口，也可从 API Platform 的 Billing 开始领取。
 2. 核对要关联的API组织、可领取金额和有效期，再激活。
 3. 到API Platform的Billing / Credit grants确认到账；订阅成功本身不代表API额度已发放。
 

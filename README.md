@@ -4,19 +4,19 @@
 
 > **安全提示：** 第三方充值服务可能需要额外的账号授权信息，请充分了解其安全风险，不要向任何不可信第三方提供密码、验证码、Cookie、Session Token 或 API Key。
 
-> 本文更新于 2026 年 11 月 24 日。**如果对你有帮助的话，希望给一个小⭐️⭐️支持一下，本教程持续更新**。
+> 本文更新于 2026 年 12 月 8 日。**如果对你有帮助的话，希望给一个小⭐️⭐️支持一下，本教程持续更新**。
 
 ## ChatGPT最近动态
 
-截至 **2026 年 11 月 24 日**，保留最近五条与 ChatGPT 使用相关的动态，按发布日期倒序排列。功能逐步开放，实际可用范围以账号、地区及工作区设置为准。
+截至 **2026 年 12 月 8 日**，整理五条近期与 ChatGPT 和 Codex 使用相关的动态，按发布日期倒序排列。功能逐步开放，实际可用范围以账号、地区及工作区设置为准。
 
 | 发布日期 | 动态 | 主要变化与可用范围 |
 | --- | --- | --- |
+| 2026-12-04 | **Codex CLI 支持直接启动云端任务** | 在终端用 `codex --cloud` 启动云端会话，用 `codex resume --cloud` 续接已有会话。 [官方更新日志](https://learn.chatgpt.com/docs/changelog#december-2026) |
+| 2026-12-02 | **Codex 下架旧版 GPT-5.6 Sol / Terra** | 大多数用户已无法新选这两个模型。已有会话仍可继续，从 12 月 23 日起在受影响会话中发出下一条消息时，将分别切换到 GPT-6.2 Sol 和 GPT-6.1 Terra。 [官方模型说明](https://learn.chatgpt.com/docs/models#gpt-56-sol-and-terra-retirement) |
 | 2026-11-23 | **GPT-6.2 加入 Chat** | 面向 Plus、Pro、Business 和 Enterprise 逐步推出，增强复杂指令、联网查找和图片理解。Chat 使用针对日常对话优化的 GPT-6.2 Sol 版本；此次更新不改变 Work/Codex 的模型。[官方说明](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) |
-| 2026-11-20 | **ChatGPT Space 向 Plus 开放** | 开始向全球年满 18 岁的 Plus 用户推出，可创建协作页面和演示文稿，并结合已连接的应用自动更新。Space 取代 Library，成为页面、幻灯片、图片和上传文件的入口。[官方说明](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) |
+| 2026-11-20 | **ChatGPT Space 向 Plus 开放** | 开始向全球年满 18 岁的 Plus 用户推出，可创建协作页面和演示文稿，并结合已连接的应用自动更新。Space 取代 Library，成为页面、幻灯片、图片和上传文件的入口。 [Space 功能说明](https://learn.chatgpt.com/docs/space) · [官方发布记录](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) |
 | 2026-11-19 | **ChatGPT 移动端新版体验** | dot 拥有独立标签页，可将 Codex、Projects、Images 等固定到标签栏。首先向部分支持地区的成年 Pro 用户推出，暂不包括欧洲经济区、英国、瑞士和韩国。[官方说明](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) |
-| 2026-11-18 | **Live Dictation 实时听写** | 边说边转写为文字，移除原有 10 分钟录音限制；向所有套餐的 iOS、Android、网页和桌面端逐步开放。这是语音输入功能，与语音对话不同。[官方说明](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) |
-| 2026-11-17 | **GPT-6.2 Astra / Sol 发布** | 加入 ChatGPT Work、Codex 和 API。Astra 面向复杂推理与专业项目，Sol 面向日常编程、写作和多步骤任务。Work 支持 Plus、Pro 等付费套餐；Pro 200 可在 Work/Codex 中使用 Sol 的 Ultrafast 模式。[官方发布](https://learn.chatgpt.com/docs/whats-new/gpt-62-astra-sol) |
 
 ## ChatGPT充值方法
 
@@ -49,7 +49,7 @@
 
 **这里推荐使用 [ChatGPT PLUS/Pro充值服务](https://payai.plus/)，支持微信、支付宝支付**。
 
-而且有质保，如果掉会员了，他们会按剩余天数赔偿或协助重新充值会员。
+会员异常时的处理方式和适用条件以商家当前的[售后政策](https://payai.plus/refund-policy)为准。
 
 下面讲解的获取卡密和充值流程，因此以下说明以该平台为例。
 
@@ -57,15 +57,24 @@
 
 👉 **[进入第三方服务页面充值 ChatGPT Plus/Pro](https://payai.plus/)**
 
-> 不过这里提示一下，充值 ChatGPT plus 和 注册codex是否需要海外手机验证没关系。即使你是GPT plus，注册 codex一定的概率还是要手机验证的。
+> Codex 支持使用 ChatGPT 账号登录。登录和验证步骤以官方客户端或页面提示为准。 [Codex 登录说明](https://learn.chatgpt.com/docs/auth)
 
 ### GPT 更新后还能不能充值？
 
 充值购买的是 **ChatGPT Plus/Pro 会员**，不是单独购买某一个模型。充值成功后，可以使用哪些模型和功能，以 OpenAI 当时向该套餐、账号和地区实际开放的内容为准。
 
-模型与套餐分别更新。GPT-6.2 Astra / Sol 已加入 Work/Codex，Chat 也开始推出针对日常对话优化的 GPT-6.2。已有会员先检查模型列表与剩余额度，无需仅因模型升级重复购买订阅；具体权限见[官方模型说明](https://learn.chatgpt.com/docs/model-selection)。需要开通会员时，可查看 [ChatGPT PLUS/PRO充值网站](https://payai.plus/) 的当前商品与到账条件。
+日常对话可在 **Chat** 查看 GPT-6.2 的开放情况。Plus 和 Pro 也可在 **Work / Codex** 的支持客户端中选择 GPT-6.2 Sol 处理日常任务，或用 GPT-6.2 Astra 处理复杂项目。已有订阅的用户可以先查看模型选择器和剩余用量。 [官方模型说明](https://learn.chatgpt.com/docs/models)
 
-最近资料核对：**2026 年 11 月 24 日**，同步上方五条官方动态。本次未重新进行第三方付款实测；历史充值截图保留原日期，当前价格、商品和售后规则以下单页面为准。
+最近一次官方资料核对为 **2026 年 12 月 8 日**。充值截图拍摄于当时的操作日期，第三方价格、支付方式和售后条件以当次下单页为准。
+
+### ChatGPT Plus 和 Pro 有哪些权益？
+
+| 套餐 | 官方月费（美元） | Work、Codex 和 API 权益 |
+| --- | --- | --- |
+| Plus | 20 | 包含 Work 和 Codex，用完套餐额度后可加购 ChatGPT credits |
+| Pro | 100、200 或 500 | 提供更高的 Work/Codex 用量。200 美元档的 Ultrafast 支持 GPT-6.2 Sol，500 美元档还支持 GPT-6.2 Astra。符合条件的 Pro 可另行激活 API credits 福利 |
+
+Work 和 Codex 共用套餐额度，具体用量和重置时间可在账号用量页查看。Space 可组织页面、幻灯片、表格和文件。已开放 Sites 的账号还可搭建并发布网站。制作和编辑网站计入 Codex 用量，官方计划从 2027 年 2 月 1 日起向 Plus、Pro 和 Business 收取超出月度额度的托管用量费用。 [套餐与用量](https://learn.chatgpt.com/docs/pricing) · [Sites 托管说明](https://learn.chatgpt.com/docs/sites/usage-and-cost) · [Pro 档位与领取步骤](./docs/chatgpt-pro-recharge-guide.md)
 
 ### 选择代充平台时看什么？
 

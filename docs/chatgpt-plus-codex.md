@@ -1,6 +1,6 @@
 ---
 title: ChatGPT Plus和Codex是什么关系？模型、额度与付费说明
-description: 讲清ChatGPT Plus与Codex的关系，更新GPT-6 Astra、GPT-6.1 Sol、GPT-6.1 Terra、Luna、Free与Go可用条件、订阅额度和API计费区别。
+description: 讲清ChatGPT Plus与Codex的关系，涵盖GPT-6.2 Astra与Sol、旧模型退役、Free和Go的使用条件、订阅额度和API计费。
 keywords:
   - ChatGPT Plus和Codex的关系
   - Codex是什么
@@ -10,8 +10,9 @@ keywords:
   - OpenAI Codex
   - Codex CLI
   - codex编程智能体
-  - GPT-6.1 Sol
-  - GPT-6 Astra Sol Luna
+  - GPT-6.2 Sol
+  - GPT-6.2 Astra
+  - GPT-6 Luna
   - Codex IDE扩展
   - ChatGPT Plus充值
   - 国内开通ChatGPT Plus
@@ -28,7 +29,7 @@ tags:
 
 # ChatGPT Plus和Codex是什么关系？模型、额度与付费说明
 
-> **2026年11月16日更新：已核对官方模型与套餐说明；支付方式、可用地区和实际额度以账号页面为准。**
+> **2026 年 12 月 8 日更新。已核对官方模型与套餐说明，实际权益以账号页面为准。**
 
 **Plus包含Codex使用权益，但“Codex必须先买Plus”和“使用Codex永远不额外收费”都不准确。** 免费入口、订阅额度、额外credits和API认证需要分开看。
 
@@ -38,7 +39,7 @@ Codex是OpenAI的编程智能体，可以读取项目、修改文件、运行命
 
 ## Plus包含什么？免费账号能用吗？
 
-Plus包含相应的Codex权益；Free、Go也有受开放进度限制的桌面端Luna入口。不同套餐的模型、客户端和额度并不相同，免费账号不应被描述为“完全不能用”。
+Plus 包含 Codex 使用额度，支持桌面应用、CLI、IDE 扩展和符合条件的云端入口。Free 和 Go 用户也可在桌面应用中使用标准速度的 GPT-6 Luna，具体取决于开放进度。 [官方套餐说明](https://learn.chatgpt.com/docs/pricing)
 
 | 使用方式 | 费用关系 |
 | --- | --- |
@@ -50,9 +51,9 @@ CLI和IDE支持ChatGPT登录或API Key认证；不能只凭“用了CLI”判断
 
 ## Codex用哪些模型？
 
-当前模型包括GPT-6 Astra、GPT-6.1 Sol、GPT-6.1 Terra、GPT-6 Sol与GPT-6 Luna。GPT-6.1 Sol可用于复杂编程和持续工作，Luna适合明确、重复的任务；可见选项以账号和客户端为准。
+Plus 和 Pro 可在 Codex 应用和 CLI 中选用 **GPT-6.2 Sol** 和 **GPT-6.2 Astra**。Sol 适合日常编程、写作和多步骤任务，Astra 适合复杂工程。Luna 适合明确、重复的小任务。 [官方模型说明](https://learn.chatgpt.com/docs/models)
 
-GPT-6.1 Sol、GPT-6.1 Terra、GPT-6 Sol、GPT-6 Luna在Work和Codex中提供，不在Chat中提供。
+在 ChatGPT 中，Work 提供完整的 GPT-6.2 Astra 和 Sol 选项。日常对话的 Chat 入口使用自己的模型选择器。 [GPT-6.2 官方说明](https://learn.chatgpt.com/docs/whats-new/gpt-62-astra-sol)
 
 ### Plus用户能用GPT-6.1 Terra吗？
 
@@ -66,13 +67,17 @@ GPT-6.1 Sol、GPT-6.1 Terra、GPT-6 Sol、GPT-6 Luna在Work和Codex中提供，�
 
 GPT-5.5已于2026年10月14日从ChatGPT登录的Codex中退役；API和API Key认证会话不受这次退役影响。旧配置中固定使用该模型的，需要改成账号当前可用的模型。
 
+### GPT-5.6 Sol 和 Terra 旧会话会怎样？
+
+2026 年 12 月 2 日，Codex 已对大多数用户从模型选择器移除 GPT-5.6 Sol 和 GPT-5.6 Terra。已有会话可以继续使用。从 12 月 23 日起，在受影响会话里发送下一条消息时，Sol 会自动换成 GPT-6.2 Sol，Terra 会换成 GPT-6.1 Terra。 [官方退役安排](https://learn.chatgpt.com/docs/models)
+
 ## Plus的额度怎么计算？
 
 任务复杂度、上下文、所选模型与运行方式都会影响消耗。Work与Codex共享相应用量，不能把套餐理解为固定次数的所有任务通票。到用量页看余额和重置时间，再决定等待重置、加购或升级。
 
-Pro也不只一个200美元档：当前有100、200、500美元月费档位，详见[Pro充值教程](./chatgpt-pro-recharge-guide.md)。最新Pro规则已取消Pro 200此前宣布的额度削减，Pro 100、Pro 500的Work/Codex额度也增加；Plus额度不变，见[官方说明](https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers)。
+Plus 为 20 美元/月，Pro 有 100、200、500 美元/月三档。Plus 和 Pro 用完套餐额度后均可加购 ChatGPT credits。Pro 200 美元档支持 GPT-6.2 Sol 的 Ultrafast，500 美元档还支持 GPT-6.2 Astra 的 Ultrafast。打开 CLI 的 `/status` 或账号用量页可查看当前额度。 [官方定价与用量](https://learn.chatgpt.com/docs/pricing) · [Pro 档位说明](./chatgpt-pro-recharge-guide.md)
 
-符合条件的Pro另有可激活的API credits福利，但它不增加ChatGPT或登录Codex的用量，也不覆盖通过API Key使用Codex的用量。不要把订阅额度、额外credits和API组织余额混为一谈，详见[福利规则](https://help.openai.com/en/articles/20001626-api-credits-benefit-for-eligible-chatgpt-subscriptions)。
+符合条件的 Pro 用户还可激活 API credits 福利，额度发放到关联的 API 组织。ChatGPT、登录 Codex 的套餐用量，以及 API Key 认证的 Codex 费用均独立计算。 [API credits 官方规则](https://developers.openai.com/api/docs/guides/chatgpt-api-credits)
 
 ## 怎样开始使用？
 
