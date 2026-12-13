@@ -29,7 +29,9 @@ tags:
 
 # ChatGPT Plus和Codex是什么关系？模型、额度与付费说明
 
-> **2026 年 12 月 8 日更新。已核对官方模型与套餐说明，实际权益以账号页面为准。**
+> **2026 年 12 月 13 日更新。** 模型开放范围和套餐权益以账号页面为准。
+
+> **GPT-6.3 Astra 已于 12 月 11 日发布。** 新增原生音视频理解，Codex 和 Responses API 支持 Persistent 模式。Codex 用户可在应用的模型选择器或 CLI 的 `/model` 中查看是否已开放。 [发布详情、实测与 API 价格](https://notes.kamacoder.com/llm/news/gpt-6-3-astra.html)
 
 **Plus包含Codex使用权益，但“Codex必须先买Plus”和“使用Codex永远不额外收费”都不准确。** 免费入口、订阅额度、额外credits和API认证需要分开看。
 

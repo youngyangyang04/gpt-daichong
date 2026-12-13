@@ -28,7 +28,9 @@ title: 怎么购买ChatGPT Plus？信用卡、PayPal、代付说明
 
 # 怎么购买ChatGPT Plus？信用卡、PayPal、代付说明
 
-> **2026 年 12 月 8 日更新。已核对官方模型与套餐说明，实际权益以账号页面为准。**
+> **2026 年 12 月 13 日更新。** 模型开放范围和套餐权益以账号页面为准。
+
+> **GPT-6.3 Astra 已于 12 月 11 日发布。** 新增原生音视频理解。ChatGPT Plus 和 Pro 用户可在 Work 的模型选择器查看开放情况。 [发布详情、实测与 API 价格](https://notes.kamacoder.com/llm/news/gpt-6-3-astra.html)
 
 很多人搜“购买最新GPT模型”，实际需要先判断的是：要在 ChatGPT 里聊天、让 Codex 写代码，还是在程序里调用 API。三者的购买和计费路径不同。
 

@@ -4,14 +4,15 @@
 
 > **安全提示：** 第三方充值服务可能需要额外的账号授权信息，请充分了解其安全风险，不要向任何不可信第三方提供密码、验证码、Cookie、Session Token 或 API Key。
 
-> 本文更新于 2026 年 12 月 8 日。**如果对你有帮助的话，希望给一个小⭐️⭐️支持一下，本教程持续更新**。
+> 本文更新于 2026 年 12 月 13 日。**如果对你有帮助的话，希望给一个小⭐️⭐️支持一下，本教程持续更新**。
 
 ## ChatGPT最近动态
 
-截至 **2026 年 12 月 8 日**，整理五条近期与 ChatGPT 和 Codex 使用相关的动态，按发布日期倒序排列。功能逐步开放，实际可用范围以账号、地区及工作区设置为准。
+截至 **2026 年 12 月 13 日**，整理六条近期与 ChatGPT 和 Codex 使用相关的动态，按发布日期倒序排列。功能逐步开放，实际可用范围以账号、地区及工作区设置为准。
 
 | 发布日期 | 动态 | 主要变化与可用范围 |
 | --- | --- | --- |
+| 2026-12-11 | **OpenAI 发布 GPT-6.3 Astra** | 新增原生音视频理解，Codex 和 Responses API 支持 Persistent 模式，可让任务持续迭代数小时。ChatGPT 从 Work 的模型选择器进入，面向 Plus、Pro、Business、Enterprise 和 Edu 分批开放。 [GPT-6.3 Astra 发布详情、实测与 API 价格](https://notes.kamacoder.com/llm/news/gpt-6-3-astra.html) |
 | 2026-12-04 | **Codex CLI 支持直接启动云端任务** | 在终端用 `codex --cloud` 启动云端会话，用 `codex resume --cloud` 续接已有会话。 [官方更新日志](https://learn.chatgpt.com/docs/changelog#december-2026) |
 | 2026-12-02 | **Codex 下架旧版 GPT-5.6 Sol / Terra** | 大多数用户已无法新选这两个模型。已有会话仍可继续，从 12 月 23 日起在受影响会话中发出下一条消息时，将分别切换到 GPT-6.2 Sol 和 GPT-6.1 Terra。 [官方模型说明](https://learn.chatgpt.com/docs/models#gpt-56-sol-and-terra-retirement) |
 | 2026-11-23 | **GPT-6.2 加入 Chat** | 面向 Plus、Pro、Business 和 Enterprise 逐步推出，增强复杂指令、联网查找和图片理解。Chat 使用针对日常对话优化的 GPT-6.2 Sol 版本；此次更新不改变 Work/Codex 的模型。[官方说明](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) |
