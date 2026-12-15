@@ -41,7 +41,7 @@ Plus 为20美元/月；Pro 当前列有100、200、500美元/月档位。先根�
 
 没有适用的官方支付方式时，部分用户会考虑人民币卡密服务。 
 
-推荐使用 [ChatGPT PLUS/Pro充值服务](https://payai.plus/)，这是独立的第三方服务平台，与 OpenAI、Anthropic 官方订阅入口不同。
+推荐使用 [ChatGPT PLUS/Pro充值服务](https://payai.plus/)（如果无法访问网站，就开个🪜，如果还无法访问，可以尝试 🪜开全局），这是独立的第三方服务平台，与 OpenAI、Anthropic 官方订阅入口不同。
 
 ![ChatGPT第三方充值历史页面示意](../assets/images/2026-06-08_09-42-27.jpg?v=20261022)
 
