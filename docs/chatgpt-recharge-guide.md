@@ -1,6 +1,6 @@
 ---
 title: 国内ChatGPT充值教程｜Plus订阅与支付宝微信付款说明
-description: 2026年12月8日更新，讲清ChatGPT Plus订阅、Work与Codex模型、官方付款和第三方人民币卡密的区别，附操作步骤及账号核对方法。
+description: 讲清ChatGPT Plus订阅、Work与Codex模型、官方付款和第三方人民币卡密的区别，附操作步骤及账号核对方法。
 keywords: [ChatGPT充值, ChatGPT Plus充值, GPT-6订阅, 支付宝充值ChatGPT, 微信充值ChatGPT, ChatGPT代充, 国内充值ChatGPT, GPT-6, ChatGPT支付方式]
 tags: [ChatGPT充值, GPT订阅, AI工具充值]
 ---
@@ -13,13 +13,11 @@ tags: [ChatGPT充值, GPT订阅, AI工具充值]
 
 想升级 ChatGPT，先分清套餐、模型和付款渠道。用支付宝或微信向第三方付款，与在 OpenAI 官网直接订阅，后续管理和售后责任并不相同。
 
-## 模型和订阅要怎么区分？
+国内用微信、支付宝充值ChatGPT会员，[直接看这里](https://payai.plus/guide) （如果链接无法访问网站，就开个🪜，如果还无法访问，可以尝试 🪜开全局）
 
-购买的是 ChatGPT 订阅，而不是某个模型的永久使用权。ChatGPT 的 Chat、Work 与 Codex 入口也不能混为一谈。
+**亲测优先，安全靠谱**
 
-Plus 和 Pro 可在 Work 网页端、移动端、桌面端以及 Codex 应用和 CLI 中使用 **GPT-6.2 Astra** 和 **GPT-6.2 Sol**。Astra 面向复杂项目，Sol 适合日常编程、写作和多步骤任务。Chat 有单独的模型选择器，具体可用选项以当前账号为准。 [GPT-6.2 官方说明](https://learn.chatgpt.com/docs/whats-new/gpt-62-astra-sol)
-
-Work 与 Codex 共用套餐额度。Free 和 Go 用户也可在桌面应用中使用标准速度的 GPT-6 Luna，具体取决于开放进度。 [官方套餐说明](https://learn.chatgpt.com/docs/pricing) · [Plus 与 Codex 的关系](./chatgpt-plus-codex.md)
+![](https://file1.kamacoder.com/i/web/20261217121522.jpg)
 
 ## Plus和Pro怎么选？
 
@@ -37,15 +35,13 @@ Plus 为20美元/月；Pro 当前列有100、200、500美元/月档位。先根�
 
 支付成功还取决于产品的地区与账号要求，不能仅靠换卡或买礼品卡判断是否可用。官网没有显示某个钱包时，不应假设绑定海外卡后就一定会出现。
 
-## 第三方卡密充值怎么操作？
+## 第三方支付宝、微信充值怎么操作？
 
 没有适用的官方支付方式时，部分用户会考虑人民币卡密服务。 
 
 推荐使用 [ChatGPT PLUS/Pro充值服务](https://payai.plus/)（如果无法访问网站，就开个🪜，如果还无法访问，可以尝试 🪜开全局），这是独立的第三方服务平台，与 OpenAI、Anthropic 官方订阅入口不同。
 
-![ChatGPT第三方充值历史页面示意](../assets/images/2026-06-08_09-42-27.jpg?v=20261022)
-
-![第三方卡密历史订单示意](../assets/images/2026-06-08_09-43-32.jpg?v=20261022)
+![](https://file1.kamacoder.com/i/web/20261217121135.jpg)
 
 ## 付款前后要检查什么？
 
