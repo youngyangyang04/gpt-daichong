@@ -18,6 +18,7 @@
 | 2026-11-23 | **GPT-6.2 加入 Chat** | 面向 Plus、Pro、Business 和 Enterprise 逐步推出，增强复杂指令、联网查找和图片理解。Chat 使用针对日常对话优化的 GPT-6.2 Sol 版本；此次更新不改变 Work/Codex 的模型。[官方说明](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) |
 | 2026-11-20 | **ChatGPT Space 向 Plus 开放** | 开始向全球年满 18 岁的 Plus 用户推出，可创建协作页面和演示文稿，并结合已连接的应用自动更新。Space 取代 Library，成为页面、幻灯片、图片和上传文件的入口。 [Space 功能说明](https://learn.chatgpt.com/docs/space) · [官方发布记录](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) |
 | 2026-11-19 | **ChatGPT 移动端新版体验** | dot 拥有独立标签页，可将 Codex、Projects、Images 等固定到标签栏。首先向部分支持地区的成年 Pro 用户推出，暂不包括欧洲经济区、英国、瑞士和韩国。[官方说明](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) |
+| [ReMynd](https://remyndai.com) | 为你的 Mac 和 AI Agent 打造的本地照相记忆桌面应用。 | - |
 
 ## ChatGPT充值方法
 
